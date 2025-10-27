@@ -1,0 +1,27 @@
+header
+{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: bisque;
+  padding: 10px 20px;
+}
+
+.logo{
+  color: darkblue;
+  font-weight: 600;
+  font-family: sans-serif;
+  font-size: 40px;
+}
+
+.item ul{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0 40px;
+}
+
+.item ul{
+  list-style: none;
+
+}
